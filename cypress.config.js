@@ -1,0 +1,12 @@
+const { defineConfig } = require("cypress");
+
+module.exports = defineConfig({
+  e2e: {
+    setupNodeEvents(on, config) {},
+    baseUrl: 'http://localhost:3000/',
+    retries: 1,
+    viewportWidth: 1920,
+    viewportHeight: 1080,
+    // implement node event listeners here
+  },
+});

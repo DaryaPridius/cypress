@@ -1,0 +1,17 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "web:headless": "npx cypress run -b chrome -C cypress.config.js",
+    "web:headed": "npx cypress run -b edge --headed -C cypress.config.js",
+    "mob:headless": "npx cypress run -b edge -C cypress2.config.js",
+    "mob:headed": "npx cypress run -b chrome --headed -C cypress2.config.js"
+  },
+  "author": "Darya Pridius",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cypress": "^14.5.4"
+  }
+}
